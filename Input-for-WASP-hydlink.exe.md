@@ -1,7 +1,3 @@
-Crnu is the velocity between segment divided by the cross sectional area between the segments and divided by the travel distance (distance between center of segments)
-
-Brintt is related to dispersion and is the dispersion coefficient E times the cross sectional area between the segments and divided by the travel distance
-
 ```
 3,4,1,1,0,2,1,   !NOSEG,NUMFLOW,NUMDHT,HDT,START,END,NUM_LAYER
 0,1,             !NUMFLOW times JQ IQ
@@ -26,3 +22,7 @@ Brintt is related to dispersion and is the dispersion coefficient E times the cr
 1,0.1,1,1,       
 1,0.1,1,1
 ```
+
+Crnu is the velocity between segment divided by the cross sectional area between the segments and divided by the travel distance (distance between center of segments)
+
+Brintt is related to dispersion and is the dispersion coefficient E times the cross sectional area between the segments and divided by the travel distance
